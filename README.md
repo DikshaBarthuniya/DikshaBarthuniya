@@ -22,7 +22,7 @@
 ---
 
 ## 📊 DSA & Coding Profiles
-- 🔗 GeeksforGeeks: https://www.geeksforgeeks.org/user/YOUR-USERNAME
+- 🔗GeeksforGeeks: https://www.geeksforgeeks.org/user/barthuniyapnx/
 - 🔗 LinkedIn: https://www.linkedin.com/in/diksha-barthuniya-08795429b/
 - 🔗 GitHub: https://github.com/DikshaBarthuniya
 
