@@ -1,38 +1,47 @@
 <h1 align="center">Hi 👋, I'm Diksha Barthuniya</h1>
-<h3 align="center">Java Backend Developer | Spring Boot | REST APIs | MySQL | DSA</h3>
+<h3 align="center">Aspiring Data Analyst & Data Scientist | SQL | Python | Excel | Power BI</h3>
 
 ---
 
 ## 🚀 About Me
-- 💻 Java Backend Developer passionate about building scalable systems
-- 🌱 Currently working on Backend Development & System Design
-- 📈 Solved 100+ DSA problems
-- 🎯 Targeting Product-Based Companies (Amazon-type / Startups)
+- 📊 I enjoy turning raw data into clear, useful insights
+- 🌱 Currently learning Data Science and Machine Learning
+- 💻 B.Tech in Computer Science Engineering
+- 🎯 Looking for Data Analyst / Data Science opportunities
 - 📍 Indore, India
 
 ---
 
 ## 🛠 Tech Stack
-- **Languages:** Java, SQL
-- **Backend:** Spring Boot, REST APIs
+- **Languages:** Python, SQL, Java
+- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
+- **Visualization:** Power BI, Tableau, Excel
 - **Database:** MySQL
-- **Tools:** Git, GitHub, VS Code, Postman
-- **Concepts:** OOPS, DSA, DBMS
+- **Data Science:** Statistics, Machine Learning, Deep Learning (Basics)
+- **Tools:** Git, GitHub, VS Code
 
 ---
 
-## 📊 DSA & Coding Profiles
-- 🔗GeeksforGeeks: https://www.geeksforgeeks.org/user/barthuniyapnx/
-- 🔗 LinkedIn: https://www.linkedin.com/in/diksha-barthuniya-08795429b/
-- 🔗 GitHub: https://github.com/DikshaBarthuniya
+## 📂 Projects
+- 📦 **Inventory Management** (Excel)
+- 🏦 **Bank Database Analysis** (SQL)
+- 💄 **Nykaa Sales Dashboard** (Power BI)
+- 🍔 **Swiggy vs Zomato** (Python, Machine Learning)
+- 🔁 **Customer Churn Prediction** (ANN, Deep Learning)
 
 ---
 
-## 🎯 2026 Goals
-- 🚀 Build 3 Production-level Backend Projects
-- 🧠 Strengthen Data Structures & Algorithms
-- 📚 Learn System Design Basics
-- 💼 Crack a Product-Based Company
+## 🎯 2026-27 Goals
+- 🚀 Build end-to-end Data Science projects
+- 📈 Strengthen SQL, Statistics and Machine Learning
+- 💼 Start my career in the data field
+
+---
+
+## 🔗 Connect With Me
+- [LinkedIn](https://www.linkedin.com/in/diksha-barthuniya-08795429b/)
+- [GitHub](https://github.com/DikshaBarthuniya)
+- [GeeksforGeeks](https://www.geeksforgeeks.org/user/barthuniyapnx/)
 
 ---
 
